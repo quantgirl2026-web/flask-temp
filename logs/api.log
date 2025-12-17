@@ -1,0 +1,24 @@
+[2025-12-17 16:10:00,569] [20084] [INFO] [DataFeed] [apscheduler.scheduler] [add_job] - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+[2025-12-17 16:10:00,581] [20084] [INFO] [DataFeed] [apscheduler.scheduler] [_real_add_job] - Added job "Get Periodic Data task" to job store "default"
+[2025-12-17 16:10:00,582] [20084] [INFO] [DataFeed] [apscheduler.scheduler] [start] - Scheduler started
+[2025-12-17 16:10:00,618] [20084] [INFO] [DataFeed] [werkzeug] [_log] - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[2025-12-17 16:10:00,618] [20084] [INFO] [DataFeed] [werkzeug] [_log] - [33mPress CTRL+C to quit[0m
+[2025-12-17 16:10:04,204] [20084] [INFO] [DataFeed] [werkzeug] [_log] - 127.0.0.1 - - [17/Dec/2025 16:10:04] "[33mGET / HTTP/1.1[0m" 404 -
+[2025-12-17 16:10:05,038] [20084] [INFO] [DataFeed] [werkzeug] [_log] - 127.0.0.1 - - [17/Dec/2025 16:10:05] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+[2025-12-17 16:10:12,457] [20084] [INFO] [DataFeed] [werkzeug] [_log] - 127.0.0.1 - - [17/Dec/2025 16:10:12] "GET /docs HTTP/1.1" 200 -
+[2025-12-17 16:10:12,818] [20084] [INFO] [DataFeed] [werkzeug] [_log] - 127.0.0.1 - - [17/Dec/2025 16:10:12] "GET /static/swagger-ui.css HTTP/1.1" 200 -
+[2025-12-17 16:10:12,821] [20084] [INFO] [DataFeed] [werkzeug] [_log] - 127.0.0.1 - - [17/Dec/2025 16:10:12] "GET /static/swagger-ui-bundle.js HTTP/1.1" 200 -
+[2025-12-17 16:10:12,824] [20084] [INFO] [DataFeed] [werkzeug] [_log] - 127.0.0.1 - - [17/Dec/2025 16:10:12] "GET /static/swagger-ui-standalone-preset.js HTTP/1.1" 200 -
+[2025-12-17 16:10:13,102] [20084] [INFO] [DataFeed] [werkzeug] [_log] - 127.0.0.1 - - [17/Dec/2025 16:10:13] "GET /openapi.json HTTP/1.1" 200 -
+[2025-12-17 18:36:44,260] [14984] [INFO] [DataFeed] [apscheduler.scheduler] [add_job] - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+[2025-12-17 18:36:44,260] [14984] [INFO] [DataFeed] [apscheduler.scheduler] [_real_add_job] - Added job "Get Periodic Data task" to job store "default"
+[2025-12-17 18:36:44,260] [14984] [INFO] [DataFeed] [apscheduler.scheduler] [start] - Scheduler started
+[2025-12-17 18:36:44,322] [14984] [INFO] [DataFeed] [werkzeug] [_log] - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[2025-12-17 18:36:44,322] [14984] [INFO] [DataFeed] [werkzeug] [_log] - [33mPress CTRL+C to quit[0m
+[2025-12-17 18:36:47,053] [14984] [INFO] [DataFeed] [werkzeug] [_log] - 127.0.0.1 - - [17/Dec/2025 18:36:47] "GET /docs HTTP/1.1" 200 -
+[2025-12-17 18:36:47,279] [14984] [INFO] [DataFeed] [werkzeug] [_log] - 127.0.0.1 - - [17/Dec/2025 18:36:47] "[36mGET /static/swagger-ui-standalone-preset.js HTTP/1.1[0m" 304 -
+[2025-12-17 18:36:47,279] [14984] [INFO] [DataFeed] [werkzeug] [_log] - 127.0.0.1 - - [17/Dec/2025 18:36:47] "[36mGET /static/swagger-ui-bundle.js HTTP/1.1[0m" 304 -
+[2025-12-17 18:36:47,279] [14984] [INFO] [DataFeed] [werkzeug] [_log] - 127.0.0.1 - - [17/Dec/2025 18:36:47] "[36mGET /static/swagger-ui.css HTTP/1.1[0m" 304 -
+[2025-12-17 18:36:48,083] [14984] [INFO] [DataFeed] [werkzeug] [_log] - 127.0.0.1 - - [17/Dec/2025 18:36:48] "GET /openapi.json HTTP/1.1" 200 -

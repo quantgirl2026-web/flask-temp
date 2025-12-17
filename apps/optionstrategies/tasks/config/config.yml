@@ -1,0 +1,21 @@
+api:
+  password: HSOqZzGxRrqssrdfddU/Sh8EfGUsyL9b1pueGTYUDCM=
+  url: http://service.tsetmc.com/WebService/TsePublicV2.asmx
+  userName: arnika.ai
+db:
+  database: datafeed
+  host: 127.0.0.1
+  password: U0q+FH+Umg9Q0gxx6g/nSx41ZjwtWJWo2KuM7x4Jtaw=
+  port: '5432'
+  user: data_lke
+logger:
+  file: logs/api.log
+  formatter: '[%(asctime)s] [%(process)d] [%(levelname)s] [DataFeed] [%(name)s] [%(funcName)s] - %(message)s'
+redis:
+  host: 127.0.0.1
+  password: kflhQ7nbZ/t0dmivvYaOARhuLG/VxiSarXMbudWH/M0=
+  port: 6379
+  signalDb: 14
+  dataDb: 13
+app:
+  proxies: {'http': '192.168.100.65:3128', 'https': '192.168.100.65:3128'}

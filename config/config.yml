@@ -1,0 +1,24 @@
+api:
+  password: HSOqZzGxRrqssrdfddU/Sh8EfGUsyL9b1pueGTYUDCM=
+  url: http://service.tsetmc.com/WebService/TsePublicV2.asmx
+  userName: arnika.ai
+db:
+  # server dtabase name:
+  # database: 'tsetmc'
+  # local database name:
+  database: 'derivatives'
+  host: 'localhost'
+  password: 'rysOUaxf5qcNBYwLJCnRIHao9P1Yt+Y2owWUQU9kvXk='
+  port: '5432'
+  user: didari
+logger:
+  file: logs/api.log
+  formatter: '[%(asctime)s] [%(process)d] [%(levelname)s] [DataFeed] [%(name)s] [%(funcName)s] - %(message)s'
+redis:
+  host: 127.0.0.1
+  password: kflhQ7nbZ/t0dmivvYaOARhuLG/VxiSarXMbudWH/M0=
+  port: 6379
+  signalDb: 14
+  dataDb: 13
+app:
+  proxies: {'http': '192.168.100.65:3128', 'https': '192.168.100.65:3128'}
